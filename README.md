@@ -53,4 +53,8 @@ forge test
 
 about 34k gas per check.
 
+## hookr advisory
+
+the same check as an advisory for Hookr's `HookrRoot` (`IHookrAdvisory`, solc 0.8.37, Hookr's conformance kit) is in [`hookr-advisory/`](./hookr-advisory). see its README.
+
 built by [toll](https://t0ll.xyz). MIT.
